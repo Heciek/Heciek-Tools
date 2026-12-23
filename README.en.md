@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="film/film-en.mp4"><img src="grafiki/en/zajawka.webp" alt="A teaser of the Heciek Tools video" width="100%"></a>
+  <a href="film/film-en.mp4?raw=true"><img src="grafiki/en/zajawka.webp" alt="A teaser of the Heciek Tools video" width="100%"></a>
   <br>
-  <a href="film/film-en.mp4">Watch the full video (41 s, with sound)</a>
+  <a href="film/film-en.mp4?raw=true">Download the full video (41 s, with sound, 9 MB)</a>
 </p>
 
 The installer is 6 MB and needs no account or administrator rights. The app is written in Rust, and when you're not using it, it goes to sleep and frees up memory.

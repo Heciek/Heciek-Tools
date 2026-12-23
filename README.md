@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="film/film.mp4"><img src="grafiki/zajawka.webp" alt="Zajawka filmu o Heciek Tools" width="100%"></a>
+  <a href="film/film.mp4?raw=true"><img src="grafiki/zajawka.webp" alt="Zajawka filmu o Heciek Tools" width="100%"></a>
   <br>
-  <a href="film/film.mp4">Obejrzyj cały film (41 s, z dźwiękiem)</a>
+  <a href="film/film.mp4?raw=true">Pobierz cały film (41 s, z dźwiękiem, 9 MB)</a>
 </p>
 
 Instalator ma 6 MB, nie wymaga konta ani uprawnień administratora. Program napisany jest w Rust, a gdy z niego nie korzystasz, zasypia i oddaje pamięć.
