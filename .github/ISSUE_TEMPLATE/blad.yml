@@ -1,0 +1,31 @@
+name: Coś nie działa
+description: Zgłoś błąd w Heciek Tools
+title: "[Błąd] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dzięki za pomoc! Zgłoszenie jest publiczne, więc nie wpisuj tu prywatnych danych i obejrzyj plik, zanim go dodasz.
+  - type: textarea
+    id: opis
+    attributes:
+      label: Co się stało?
+      description: Co było robione, co poszło nie tak i co miało się stać.
+    validations:
+      required: true
+  - type: input
+    id: wersja
+    attributes:
+      label: Wersja programu
+      description: Znajdziesz ją na ekranie „O projekcie”.
+      placeholder: 0.27.0
+    validations:
+      required: true
+  - type: textarea
+    id: plik
+    attributes:
+      label: Plik ze zgłoszeniem
+      description: Kliknij „Zgłoś błąd” w programie i przeciągnij tutaj plik HTML z folderu Pobrane.
+    validations:
+      required: false
