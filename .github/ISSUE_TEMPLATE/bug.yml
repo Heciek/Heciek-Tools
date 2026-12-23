@@ -1,0 +1,31 @@
+name: Something doesn't work (English)
+description: Report a problem in Heciek Tools
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! This report is public, so don't include private data and look through the file before adding it.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What you were doing, what went wrong and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: You'll find it on the “About the project” screen.
+      placeholder: 0.27.0
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: Report file
+      description: Click “Report a problem” in the app and drag in the HTML file from your Downloads folder.
+    validations:
+      required: false

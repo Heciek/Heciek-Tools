@@ -1,3 +1,5 @@
+<p align="right"><b>Polski</b> · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <img src="grafiki/baner.webp" alt="Heciek Tools: codzienne narzędzia w jednym oknie" width="100%">
 </p>
@@ -95,7 +97,7 @@ Przy pierwszym pobieraniu lub konwersji program ściągnie potrzebne składniki,
 
 **Nie ma przycisku „Uruchom mimo to”?** Na komputerze działa wtedy pewnie Inteligentna kontrola aplikacji. Blokuje ona programy bez podpisu i [nie pozwala dodać wyjątku](https://support.microsoft.com/windows/smart-app-control-faq-285ea03d-fa88-4d56-882e-6698afdb7003). Nie wyłączaj jej tylko dla tego programu, bo chroni cały komputer.
 
-**Aktualizacja:** pobierz nowszy instalator i uruchom go bez odinstalowywania starej wersji. Ważne dane zapisz wcześniej w Ustawieniach, w dziale z kopią danych.
+**Aktualizacja:** pobierz nowszy instalator i uruchom go bez odinstalowywania starej wersji. Ważne dane zapisz wcześniej w Ustawieniach, w dziale **Kopia i dane**.
 
 ## Zgłaszanie błędów
 
