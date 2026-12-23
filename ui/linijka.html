@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Linijka</title>
+<link rel="stylesheet" href="./styl.css">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:transparent;font-family:'Inter Variable',sans-serif;user-select:none;-webkit-user-select:none}
+#l{position:fixed;inset:0;border-radius:10px;background:#fff3c9;color:#3b3113;overflow:hidden;cursor:grab;display:none}
+#l canvas{position:absolute;inset:0;width:100%;height:100%}
+#m{position:absolute;display:flex;gap:4px;right:10px;bottom:9px}
+.pion #m{flex-direction:column;right:9px;bottom:12px}
+#m button{font:600 12.5px 'Inter Variable',sans-serif;min-width:34px;height:28px;padding:0 9px;border:0;border-radius:8px;background:rgba(59,49,19,.12);color:#3b3113;cursor:pointer;display:grid;place-items:center}
+#m button:hover{background:rgba(59,49,19,.22)}
+.pion #m button{padding:0 4px}
+#o{position:fixed;inset:0;display:none;background:rgba(8,12,30,.18);cursor:crosshair;touch-action:none}
+#p{position:absolute;display:none;box-sizing:border-box;border:1.5px solid #fff;outline:1px solid rgba(0,0,0,.45);background:rgba(26,76,252,.2)}
+#w,#h{position:absolute;white-space:nowrap;border-radius:9px;background:#0b0f1a;color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
+#w{display:none;padding:7px 12px;font-size:14px}
+#h{left:50%;top:36px;transform:translateX(-50%);padding:11px 18px;font-size:14.5px}
+</style>
+</head>
+<body>
+<div id="l"><canvas></canvas><div id="m"><button id="j"></button><button id="r"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.750 9.750 0 0 0-6.740 2.740L3 8M3 3v5h5"/></svg></button><button id="x"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg></button></div></div>
+<div id="o"><div id="p"></div><div id="w"></div><div id="h"></div></div>
+<script type="module" src="./linijka.js"></script>
+</body>
+</html>

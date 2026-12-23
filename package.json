@@ -1,0 +1,1 @@
+{"name":"heciek-tools","private":true,"license":"GPL-3.0-only","version": "0.27.0","scripts":{"tauri":"tauri"},"devDependencies":{"@tauri-apps/cli":"^2","acorn":"^8.19.2","esbuild":"^0.28.2"},"dependencies":{"@fontsource-variable/inter":"^5.3.2","@tauri-apps/api":"^2.13.0","pdfjs-dist":"^6.5.438","preact":"^11.3.0"}}

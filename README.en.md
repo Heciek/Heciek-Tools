@@ -115,6 +115,19 @@ The app removes file names, web addresses and your user name from the log, but t
 
 Your settings, notes, history and statistics stay on your computer. The app has no ads or accounts and never sends reports by itself. It goes online to download the videos you choose, its components, the weather and exchange rates, and to run network tests.
 
+## Source code
+
+Heciek Tools is open source under the [GPL-3.0](LICENSE) licence. You can use, change and share the code. If you distribute a modified version, you must share its source under the same licence.
+
+The app is written in Rust and JavaScript. To build it you need Rust 1.90 and Node 22 or newer:
+
+```
+npm install
+npx tauri build
+```
+
+The code and its [developer notes](CZYTAJ.md) are in Polish. Third-party licences are listed in [LICENCJE.md](LICENCJE.md).
+
 ## Built with
 
 Downloads are powered by [yt-dlp](https://github.com/yt-dlp/yt-dlp), conversion and editing by [FFmpeg](https://ffmpeg.org). The window is built on [Tauri](https://tauri.app). Weather comes from [Open-Meteo](https://open-meteo.com) and exchange rates from the National Bank of Poland. The icons are from [Lucide](https://lucide.dev).

@@ -115,6 +115,19 @@ Program usuwa z dziennika nazwy plików, adresy stron i nazwę użytkownika, ale
 
 Ustawienia, notatki, historia i statystyki zostają na Twoim komputerze. Program nie ma reklam ani konta i sam nie wysyła zgłoszeń. Z internetem łączy się po to, żeby pobrać wskazane filmy, składniki, pogodę i kursy walut oraz zrobić testy sieci.
 
+## Kod źródłowy
+
+Heciek Tools jest otwartym oprogramowaniem na licencji [GPL-3.0](LICENSE). Możesz używać kodu, zmieniać go i udostępniać dalej. Jeśli rozdajesz przerobioną wersję, udostępnij też jej kod na tej samej licencji.
+
+Program jest napisany w Rust i JavaScript. Do zbudowania potrzebne są Rust 1.90 i Node 22 albo nowsze:
+
+```
+npm install
+npx tauri build
+```
+
+Budowę programu opisuje [CZYTAJ.md](CZYTAJ.md), a licencje cudzych elementów [LICENCJE.md](LICENCJE.md).
+
 ## Z czego korzysta
 
 Pobieranie działa dzięki [yt-dlp](https://github.com/yt-dlp/yt-dlp), a konwersja i montaż dzięki [FFmpeg](https://ffmpeg.org). Okno zbudowane jest na [Tauri](https://tauri.app). Pogodę podaje [Open-Meteo](https://open-meteo.com), a kursy walut NBP. Ikony pochodzą z zestawu [Lucide](https://lucide.dev).

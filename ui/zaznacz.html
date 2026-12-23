@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Zaznacz fragment ekranu</title>
+<link rel="stylesheet" href="./styl.css">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:transparent;font-family:Inter,'Segoe UI',sans-serif;user-select:none;-webkit-user-select:none;cursor:crosshair}
+#o{position:fixed;inset:0;touch-action:none;background:rgba(8,12,30,.34)}
+#o.f{background:none}
+/* Przyciemnienie wokół zaznaczenia to jeden bardzo szeroki cień, więc przeciąganie nie kosztuje przerysowania ekranu. */
+#p{position:absolute;display:none;box-sizing:border-box;border:1.5px solid #fff;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.45),0 0 0 9999px rgba(8,12,30,.34)}
+#w,#h{position:absolute;white-space:nowrap;background:#0b0f1a;color:#fff;font-weight:600;font-variant-numeric:tabular-nums;pointer-events:none}
+#w{display:none;padding:7px 12px;font-size:13.5px;border-radius:9px}
+#h{left:50%;top:36px;transform:translateX(-50%);padding:12px 20px;font-size:14.5px;border-radius:12px;font-weight:500}
+#h kbd{font:inherit;font-weight:600;margin-left:14px;opacity:.72}
+</style>
+</head>
+<body>
+<div id="o"><div id="p"></div><div id="w"></div><div id="h"><span id="t"></span><kbd id="e"></kbd></div></div>
+<script type="module" src="./zaznacz.js"></script>
+</body>
+</html>

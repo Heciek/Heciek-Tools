@@ -1,0 +1,51 @@
+/* Mini widget na pulpicie Windows. Kolory bierze z motywów w styl.css, a rozmiar z wielkości okna. */
+html,body,#app{height:100%;margin:0;overflow:hidden;background:transparent;user-select:none;-webkit-user-select:none}
+.mn{position:relative;box-sizing:border-box;transform-origin:0 0;font-family:Inter,'Segoe UI',sans-serif;color:var(--gf5);cursor:grab;opacity:var(--ca);transition:opacity .2s}
+.mn:is(:hover,:has(:focus-visible)){opacity:1}
+.mn>.tlo2{position:absolute;inset:2px;box-sizing:border-box;border-radius:20px;background:var(--g1a);border:1px solid var(--g3a);opacity:var(--kr)}
+.mn main{position:absolute;inset:2px;display:grid;grid-auto-rows:1fr}
+.mn .po{position:relative;box-sizing:border-box;min-width:0;min-height:0;padding:14px 16px;display:flex;flex-direction:column}
+.mn .lw::before,.mn .nad::after{content:"";position:absolute;background:var(--g3a);opacity:max(.35,var(--kr))}
+.mn .lw::before{left:0;top:14px;bottom:14px;width:1px}.mn .nad::after{top:0;left:16px;right:16px;height:1px}
+/* Na przezroczystym tle napisy muszą być czytelne nad każdym oknem. */
+.mn.prz :is(h1,b,small,strong,.pu,textarea){text-shadow:0 0 2px var(--g1a),0 0 5px var(--g1a),0 1px 2px var(--g1a);color:var(--gf5)}
+.mn.prz :is(.mu:not(.gr),.r)>svg,.mn.prz .mu:not(.gr) svg{filter:drop-shadow(0 0 2px var(--g1a))}
+.mn h1{margin:0;font-size:12.5px;font-weight:500;color:var(--gb4);line-height:18px;flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mn h1 em{font-style:normal;font-size:11px;font-weight:600;padding:1px 6px;margin-right:6px;border-radius:8px;background:var(--g33);color:var(--gf5)}
+.mn b{font-size:35px;font-weight:600;letter-spacing:-.035em;line-height:40px;font-variant-numeric:tabular-nums}
+.mn b.dl{font-size:29px}
+.mn b.sl{font-size:24px;letter-spacing:-.02em}
+.mn small{font-size:12.5px;line-height:17px;color:var(--gb4);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
+.mn .pu{margin:0;flex:1;display:flex;align-items:center;font-size:15px;font-weight:500;color:var(--gb4)}
+.mn .r{display:flex;align-items:center;gap:12px;flex:1;min-height:0;min-width:0}
+.mn .r>div{display:flex;flex-direction:column;min-width:0}
+.mn .pas{height:5px;flex:none;border-radius:3px;background:var(--g33);overflow:hidden}.mn .pas i{display:block;height:100%;border-radius:3px;background:var(--ac);transform-origin:0 50%}
+.mn button{font:inherit;border:0;cursor:pointer;color:var(--gf5);background:var(--g2a);display:grid;place-items:center;padding:0}
+.mn button:hover{background:var(--g43)}.mn button:focus-visible{outline:2px solid var(--foc);outline-offset:1px}
+.mn button:disabled{opacity:.35;cursor:default}
+.mn .gl{width:42px;height:42px;border-radius:50%;background:var(--ac);color:#fff;flex:none}.mn .gl:hover{background:var(--ac);filter:brightness(1.12)}
+.mn .cz{height:30px;padding:0 11px;border-radius:15px;font-size:13px;font-weight:500}
+.mn nav{position:absolute;right:8px;top:7px;display:flex;gap:3px;opacity:0;transition:opacity .15s;z-index:1}
+.mn .po:is(:hover,:has(:focus-visible)) nav{opacity:1}
+.mn .po:is(:hover,:has(:focus-visible)) :is(h1,.ut){padding-right:calc(var(--nav) - 6px)}
+.mn nav button{width:24px;height:24px;border-radius:8px}
+.mn .gl.dr{background:var(--g2a);color:var(--gf5)}.mn .gl.dr:hover{background:var(--g43);filter:none}
+/* Nad gotowymi czasami i pod nazwą pliku jest mniej miejsca. */
+.mn .gl.ma{width:34px;height:34px}
+/* Muzyka */
+.mn .ut{display:flex;align-items:center;gap:10px;min-width:0;height:38px;flex:none}
+.mn .ut>div{flex:1;min-width:0;display:flex;flex-direction:column}
+.mn .ut strong{font-size:13.5px;font-weight:600;line-height:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mn .ut img,.mn .okl{width:38px;height:38px;border-radius:9px;flex:none;object-fit:cover}.mn .okl{display:grid;place-items:center;background:var(--g2a);color:var(--gb4)}
+.mn .ster{display:flex;align-items:center;gap:4px;flex:1;min-height:0}.mn .ster small{margin-left:auto}
+.mn .mu{width:28px;height:28px;border-radius:50%;background:transparent}.mn .mu:disabled{background:transparent}.mn .mu.gr{background:var(--ac);color:#fff}.mn .mu.gr:hover{filter:brightness(1.12)}
+.mn .mu svg{width:16px;height:16px}
+/* Notatka */
+.mn textarea{flex:none;height:57px;box-sizing:border-box;width:calc(100% + 8px);margin:3px -8px 0 0;padding:0 8px 0 0;border:0;outline:0;resize:none;background:transparent;color:var(--gf5);font:inherit;font-size:13.5px;line-height:19px;cursor:text;user-select:text;-webkit-user-select:text;scrollbar-width:thin;scrollbar-color:var(--g4a) transparent}
+.mn textarea::placeholder{color:var(--ga0)}
+/* Uchwyt do zmiany wielkości, w jednym z rogów: góra albo dół, lewo albo prawo. */
+.mn .uch{position:absolute;width:20px;height:20px;opacity:0;transition:opacity .15s;touch-action:none;z-index:2}
+.mn:hover .uch{opacity:1}
+.mn .uch::before{content:"";position:absolute;inset:5px;box-sizing:border-box;border:2px solid var(--ga0);border-radius:10px 0 0 0;border-right:0;border-bottom:0}
+.mn .uch.ugl{left:2px;top:2px;cursor:nwse-resize}.mn .uch.ugp{right:2px;top:2px;cursor:nesw-resize;transform:rotate(90deg)}
+.mn .uch.udp{right:2px;bottom:2px;cursor:nwse-resize;transform:rotate(180deg)}.mn .uch.udl{left:2px;bottom:2px;cursor:nesw-resize;transform:rotate(-90deg)}
