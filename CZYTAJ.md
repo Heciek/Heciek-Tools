@@ -265,6 +265,12 @@ Okno zgłoszenia to `ui/czesci/zgloszenie.js`, otwiera je Ctrl + Shift + B, menu
 Plik to HTML w folderze Pobrane. Program niczego nie wysyła. Zasobnik ma zapis bez okna i bez zrzutu, na wypadek gdyby okno się nie otwierało.
 Z ustawień idą same liczby i przełączniki, a ostatnie kroki to tylko nazwy ekranów i poleceń.
 
+## Wersja w przeglądarce
+
+`strona/` buduje okrojoną wersję z tych samych ekranów: `node strona/zbuduj.mjs` daje folder `dist-strona/` na hosting, a z `--jeden` także jeden plik HTML w `dist-strona-jeden/`, który otwiera się dwuklikiem.
+Kod w `ui/` zostaje jeden. `strona/zmiany.mjs` opisuje różnice i przerywa budowanie, gdy zmieniany fragment zniknie. `strona/ui/rdzen.js` zastępuje polecenia Rusta, a `strona/ui/praca.js` liczy PDF, obrazy i kody QR poza ekranem. Pliki nie opuszczają przeglądarki.
+Nowe zdania tłumaczy się w `strona/jezyki/`.
+
 ## Testy
 
     cargo test
