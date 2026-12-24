@@ -6,3 +6,6 @@ ui/widok.gen.js
 ui/czesci/wzory.gen.js
 src-tauri/jezyki.gen.json
 __pycache__/
+.strona/
+dist-strona/
+dist-strona-jeden/

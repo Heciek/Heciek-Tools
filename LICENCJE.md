@@ -17,6 +17,7 @@ Wygląd części ekranów i animacji był wzorowany na [uiarc.dev](https://uiarc
 - [Preact](https://preactjs.com): MIT
 - [PDF.js](https://mozilla.github.io/pdf.js/): Apache-2.0
 - [Tauri](https://tauri.app) i jego wtyczki: MIT albo Apache-2.0
+- Tylko wersja w przeglądarce (`strona/`): [@cantoo/pdf-lib](https://github.com/cantoo-scribe/pdf-lib) i [fflate](https://github.com/101arrowz/fflate) na MIT, [jsQR](https://github.com/cozmo/jsQR) na Apache-2.0, [libheif-js](https://github.com/catdad-experiments/libheif-js) na LGPL-3.0
 - Pozostałe biblioteki są w `package-lock.json` i `src-tauri/Cargo.lock`. Mają licencje MIT, Apache-2.0, BSD, ISC, MPL-2.0, BSL-1.0, Zlib, Unicode-3.0 i podobne.
 
 ## Pobierane przez program
